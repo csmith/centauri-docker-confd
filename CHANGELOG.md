@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.6.7 - 2026-12-11
+
+- Update to Go 1.27.5 (GO-2026-7051, CVE-2026-97044)
+- Update dependencies
+
 ## 1.6.6 - 2026-11-25
 
 - Update dependencies
